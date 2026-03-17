@@ -1,0 +1,100 @@
+@charset "UTF-8";
+:root {
+       --bg-color: #f0f2f5;
+       --primary-color: #4f46e5;
+       --text-main: #111827;
+       --text-sub: #6b7280;
+       --card-bg: #ffffff;
+   }
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.header {
+    width: 100%;
+    background: var(--primary-color);
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 3rem;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.75rem;
+    letter-spacing: -0.025em;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    width: 90%;
+    max-width: 1000px;
+    padding-bottom: 3rem;
+}
+
+.nav-card {
+    background: var(--card-bg);
+    text-decoration: none;
+    color: var(--text-main);
+    padding: 1.5rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    border: 2px solid transparent;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.nav-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary-color);
+}
+
+.icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.nav-card span {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.nav-card small {
+    color: var(--text-sub);
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+}
+.nav-card.delete-action:hover {
+    border-color: #ef4444; /* Red border on hover */
+    box-shadow: 0 10px 15px -3px rgba(239, 68, 68, 0.2);
+}
+
+.nav-card.delete-action .icon {
+    filter: drop-shadow(0 0 5px rgba(239, 68, 68, 0.2));
+}
+
+.nav-card.delete-action span {
+    color: #b91c1c; /* Darker red text */
+}
+
+   /* Responsive adjustment */
+@media (max-width: 600px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}

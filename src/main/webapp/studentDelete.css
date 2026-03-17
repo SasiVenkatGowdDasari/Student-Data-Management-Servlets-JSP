@@ -1,0 +1,139 @@
+@charset "UTF-8";
+:root {
+    --danger: #ef4444;
+    --danger-hover: #dc2626;
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+    --bg: #f9fafb;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.delete-container {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.header-box {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.search-card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.search-form {
+    display: flex;
+    gap: 10px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.btn-search {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Confirmation Area */
+.confirm-box {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 2px solid #fee2e2;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.warning-text {
+    color: var(--danger);
+    margin-bottom: 20px;
+}
+
+/* Mini Profile Card inside Delete Page */
+.profile-card {
+    background: #fef2f2;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.avatar-circle {
+    width: 60px;
+    height: 60px;
+    background: var(--danger);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 auto 10px;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-delete {
+    background: var(--danger);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-delete:hover {
+    background: var(--danger-hover);
+}
+
+.btn-cancel {
+    background: #e5e7eb;
+    color: var(--text-dark);
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-align: center;
+}
+.warning { background: #fef3c7; color: #92400e; }
+.error { background: #fee2e2; color: #b91c1c; }
